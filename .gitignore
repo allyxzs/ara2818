@@ -1,0 +1,24 @@
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*~
+
+# Local timeline drafts (local-first: keep embargoed dates out of git)
+*.local.md
+notes/
+drafts/
+
+# Logs and temporary files
+*.log
+tmp/
+.cache/
+
+# Node (tests only; no dependencies are required)
+node_modules/
+npm-debug.log*
